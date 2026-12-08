@@ -1,0 +1,10 @@
+# Local credentials; publish config.example.json instead.
+config.json
+.env
+__pycache__/
+*.py[cod]
+output/
+*.tmp
+# Download datasets locally; keep only the empty input directory in the release.
+instruction/*
+!instruction/.gitkeep

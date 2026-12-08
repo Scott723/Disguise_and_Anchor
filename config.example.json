@@ -1,0 +1,17 @@
+{
+  "api_key": {
+    "dashscope": "",
+    "openrouter": ""
+  },
+  "base_url": {
+    "dashscope": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "openrouter": "https://openrouter.ai/api/v1",
+    "openrouter_anthropic": "https://openrouter.ai/api"
+  },
+  "local_models": {
+    "Qwen3.5-9B": "",
+    "QWEN3-VL": "",
+    "QWEN2-5-VL": "",
+    "LLaVA-OneVision-2-8B-Instruct": ""
+  }
+}

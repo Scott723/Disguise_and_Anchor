@@ -1,0 +1,16 @@
+# Python 3.10, CUDA 12.4.
+--extra-index-url https://download.pytorch.org/whl/cu124
+
+openai==2.53.0
+anthropic==0.112.0
+Pillow==12.2.0
+tqdm==4.67.3
+torch==2.6.0+cu124
+torchvision==0.21.0+cu124
+transformers==5.8.0
+accelerate==1.13.0
+llama-cpp-python==0.3.31
+numpy==2.2.6
+tokenizers==0.22.2
+huggingface-hub==1.17.0
+safetensors==0.8.0
